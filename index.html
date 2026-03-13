@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sentiment Analyzer</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+    <h2 class="text-center"><b>Emotion Text Counter</b></h2>
+    <div class="form-group">
+        <label>Enter Text</label>
+        <textarea id="userText" class="form-control" rows="5"></textarea>
+    </div>
+    <button id="analyzeBtn" class="btn btn-primary">Analyze Sentiment</button>
+    <hr>
+    <h4><b>Result</b></h4>
+    <p><strong>Love Words Count:</strong> <span id="loveCount">0</span></p>
+    <p>Words: <span id="loveList"></span></p>
+    <p><strong>Hate Words Count:</strong> <span id="hateCount">0</span></p>
+    <p>Words: <span id="hateList"></span></p>
+    <p><strong>Sad Words Count:</strong> <span id="sadCount">0</span></p>
+    <p>Words: <span id="sadList"></span></p>
+    <h3 id="sentimentResult"></h3>
+</div>
+</body>
+</html>
+
+
+
+
